@@ -1,0 +1,25 @@
+{
+  "name": "WikiWikiWord – Replace doomscrolling with Wikipedia",
+  "short_name": "WikiWikiWord",
+  "description": "Replace doomscrolling with random Wikipedia articles. Learn something new – installable PWA, no account needed.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "natural",
+  "theme_color": "#1a1d24",
+  "background_color": "#1a1d24",
+  "categories": ["education", "entertainment"],
+  "icons": [
+    {
+      "src": "images/WikiWikiWord.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/WikiWikiWord.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
